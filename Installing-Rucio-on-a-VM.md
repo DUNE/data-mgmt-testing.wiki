@@ -22,8 +22,8 @@ yum install osg-ca-certs
 That completes your one-time setup.
 
 Whenever you log in for the day, invoke kx509 to get your certificate for the day and tell the system where rucio is.
-<ore>
-export RUCIO_HOME=`pwd`/rucio/ 
+<pre>
+export RUCIO_HOME=$HOME/rucio/ 
 kx509
 </pre>
 
