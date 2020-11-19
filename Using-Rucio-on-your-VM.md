@@ -17,3 +17,5 @@ tells you which vm's are available.  If you have one,
  `ssh <username>@<thatvm>.fnal.gov`
 
 otherwise you need to go to the [[Installing Rucio on a VM]] and start one up again
+
+You then need to remember to 
