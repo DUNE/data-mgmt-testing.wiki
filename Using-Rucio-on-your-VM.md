@@ -1,0 +1,17 @@
+ok, so you've made a VM  
+
+to get to the VM's from your own machine
+
+ kinit -f <username>@FNAL.GOV
+
+to get to Fermilab in the first place
+
+ ssh -K $USER@fcluigpvm01.fnal.gov   
+ 
+ok now you are there you need to find your VM - see 
+
+ one_check-pingVMs.sh
+
+tells you which vm's are available.  If you have one, 
+
+ssh <username>@<thatvm>.fnal.gov
