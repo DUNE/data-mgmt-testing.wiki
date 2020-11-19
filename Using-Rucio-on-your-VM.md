@@ -24,5 +24,6 @@ to fire up rucio
 
 <pre> cd $HOME/rucio
 . bin/activate
+rucio whoami # to test that you exist
 </pre>
 
