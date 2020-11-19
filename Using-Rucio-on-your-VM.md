@@ -1,6 +1,6 @@
 ok, so you've made a VM  
 
-to get to the VM's from your own machine
+to get to the VM's from your own machine, need to do this once a day
 
  <pre> kinit -f <username>@FNAL.GOV` </pre>
 
