@@ -20,6 +20,8 @@ otherwise you need to go to the [[Installing Rucio on a VM]] and start one up ag
 
 You then need to remember to redo your kx509 once a day.
 
+<pre> kx509 </pre>
+
 to fire up rucio
 
 <pre> cd $HOME/rucio
