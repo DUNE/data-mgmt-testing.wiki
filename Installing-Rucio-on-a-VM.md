@@ -43,7 +43,7 @@ account = schellma
 auth_type = x509_proxy
 #client_x509_proxy = $X509_USER_PROXY
 request_retries = 3
-<pre> 
+</pre> 
 
 but with your username.
 
