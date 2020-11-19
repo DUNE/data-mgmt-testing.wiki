@@ -14,4 +14,4 @@ ok now you are there you need to find your VM - see
 
 tells you which vm's are available.  If you have one, 
 
-ssh <username>@<thatvm>.fnal.gov
+ ssh <username>@<thatvm>.fnal.gov
