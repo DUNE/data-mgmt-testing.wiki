@@ -26,6 +26,27 @@ wget http://repo.opensciencegrid.org/osg/3.5/osg-3.5-el7-release-latest.rpm
 yum install osg-ca-certs
 </pre>
 
+You need to update the rucio config
+
+<pre>
+ksu # make yourself root
+</pre>
+
+edit `/opt/rucio/etc/rucio.cfg ` to look like:
+
+<pre>
+rucio_host = https://dune-rucio.fnal.gov:443
+auth_host = https://auth-dune-rucio.okd.fnal.gov:443
+
+ca_cert = /etc/grid-security/certificates
+account = schellma
+auth_type = x509_proxy
+#client_x509_proxy = $X509_USER_PROXY
+request_retries = 3
+<pre> 
+
+but with your username.
+
 That completes your one-time setup.
 
 Whenever you log in for the day, invoke kx509 to get your certificate for the day and tell the system where rucio is.
