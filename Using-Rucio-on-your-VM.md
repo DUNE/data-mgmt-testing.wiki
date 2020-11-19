@@ -18,4 +18,5 @@ tells you which vm's are available.  If you have one,
 
 otherwise you need to go to the [[Installing Rucio on a VM]] and start one up again
 
-You then need to remember to 
+You then need to remember to redo your kx509 once a say.
+
