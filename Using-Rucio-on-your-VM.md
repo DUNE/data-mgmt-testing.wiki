@@ -29,3 +29,15 @@ to fire up rucio
 rucio whoami # to test that you exist
 </pre>
 
+To see what rucio is doing:
+
+<pre>
+rucio list-rules --account=dunepro  #lists all the rules
+
+rucio list-rules --account=dunepro | grep np04_raw_run_number_4578  # shows you the rules for a particular dataset
+
+rucio list-file-replicas protodune-sp:np04_raw_run004578_0001_dl5.root shows you where a particular datafile is.
+
+rucio list-dids --account=dunepro # list all data identifiers. (seems to only do CONTAINERS, and DATASET for now 
+
+
