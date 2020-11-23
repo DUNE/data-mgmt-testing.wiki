@@ -9,6 +9,22 @@ ssh -K $USER@fcluigpvm01.fnal.gov
 onetemplate list 
 </pre>
 
+Then, first time, make a VM following the above instructions. 
+
+<pre>
+onetemplate instantiate "SLF7V_DynIP_Home" --name "$USER test VM" 
+onevm list
+sleep 100  # wait for it to spin up!
+one_check-pingVMs.sh
+</pre>
+
+You should now have a list of your VM's
+
+You can keep them around but when you are really done you can remove via
+<pre> onevm delete processid # processid is the # in the list of your vms.
+</pre>
+
+
 https://rucio.readthedocs.io/en/latest/installing_clients.html  is how to install the client, do this once your VM is up.
 Actually, we're doing this using python3 so need to do
 
