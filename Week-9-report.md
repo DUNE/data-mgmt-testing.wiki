@@ -1,0 +1,1 @@
+We created a small prototype as a demonstration of our initial conception of the project.  You can see this visualization [put link here].  This program takes log files output from Kibana, formats them properly into a JSON, and finally uses them to create a visualization.
