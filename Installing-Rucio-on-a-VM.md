@@ -51,7 +51,7 @@ ksu # make yourself root
 edit `/opt/rucio/etc/rucio.cfg ` to look like:
 
 <pre>
-rucio_host = https://dune-rucio.fnal.gov:443
+rucio_host = https://dune-rucio.okd.fnal.gov:443
 auth_host = https://auth-dune-rucio.okd.fnal.gov:443
 
 ca_cert = /etc/grid-security/certificates
