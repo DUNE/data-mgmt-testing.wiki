@@ -25,7 +25,7 @@ sleep 100  # wait for it to spin up!
 one_check-pingVMs.sh
 </pre>
 
-You should now have a list of your VM's
+IF you do "systemctl stop iptables" you can make it so that you can ssh directly into your VM from off-site.
 
 You can keep them around but when you are really done you can remove via
 <pre> 
