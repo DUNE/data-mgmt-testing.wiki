@@ -4,6 +4,13 @@ https://cdcvs.fnal.gov/redmine/projects/fcl/wiki/OpenNebula4_New_User_Quick_Star
 
 to log in:
 
+from off-site Fermilab first go to 
+<pre>
+ssh -K $USER@fcluigpvm02.fnal.gov
+</pre>
+
+Note $USER is your user name at Fermilab, not necessarily the user name on your local system.
+Then 
 <pre>
 ssh -K $USER@fcluigpvm01.fnal.gov
 onetemplate list 
@@ -21,16 +28,65 @@ one_check-pingVMs.sh
 You should now have a list of your VM's
 
 You can keep them around but when you are really done you can remove via
-<pre> onevm delete processid # processid is the # in the list of your vms.
+<pre> 
+onevm delete processid # processid is the # in the list of your vms.
 </pre>
 
 
 https://rucio.readthedocs.io/en/latest/installing_clients.html  is how to install the client, do this once your VM is up.
+There is a bug in the python3 client so we are using the python2 client for now.  Python3 instructions are below.
+
+as root 
+<pre>
+yum install python-virtualenv
+</pre>
+
+Then as your non-privileged user
+<pre>
+virtualenv rucio
+cd rucio
+. bin/activate
+pip install --upgrade pip
+pip install --upgrade setuptools
+pip install --upgrade wheel
+pip install rucio-clients
+pip install gfal2-python
+</pre>
+
+Create the file ~/rucio/etc/rucio.cfg
+It should look like this:
+<pre>
+[client]
+rucio_host = https://dune-rucio.okd.fnal.gov
+auth_host = https://auth-dune-rucio.okd.fnal.gov
+
+ca_cert = /etc/grid-security/certificates
+account = timm
+auth_type = x509_proxy
+#client_x509_proxy = $X509_USER_PROXY
+request_retries = 3
+</pre>
+
+In place of "account = timm" substitute your own account.
+
+
+
+Python3 instructions:
 Actually, we're doing this using python3 so need to do
+
+As root:
+<pre>
+yum install gfal2-python3>
+</pre>
+
+As non-privileged user:
 
 <pre>
 python3 -m venv rucio
 . rucio/bin/activate
+pip3 install --upgrade pip
+pip3 install --upgrade setuptools
+pip3 install --upgrade wheel
 pip3 install rucio-clients
 
 </pre>
@@ -44,11 +100,9 @@ yum install osg-ca-certs
 
 You need to update the rucio config
 
-<pre>
-ksu # make yourself root
-</pre>
 
-edit `/opt/rucio/etc/rucio.cfg ` to look like:
+
+edit `~/rucio/etc/rucio.cfg ` to look like:
 
 <pre>
 rucio_host = https://dune-rucio.okd.fnal.gov:443
