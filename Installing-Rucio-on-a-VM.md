@@ -105,6 +105,7 @@ You need to update the rucio config
 edit `~/rucio/etc/rucio.cfg ` to look like:
 
 <pre>
+[client]
 rucio_host = https://dune-rucio.okd.fnal.gov:443
 auth_host = https://auth-dune-rucio.okd.fnal.gov:443
 
