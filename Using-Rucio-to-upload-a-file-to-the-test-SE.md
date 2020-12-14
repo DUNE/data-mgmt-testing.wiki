@@ -5,6 +5,6 @@ To successfully use rucio to upload and download files:
 <li> yum install xrootd-client fetch-crl gfal2-python3
 <li> make a 1gbtestfile as follows:  dd if=/dev/zero of=1gbtestfile.myname  bs=1024 count=1000000
 <li> get a voms proxy as follows
-<li> voms-proxy-init -voms dune:/dune/Role=Analysis
+<li> voms-proxy-init -voms dune:/dune/Role=Analysis -noregen
 <li> rucio -v -a test  upload --rse FNAL_DCACHE_TEST --lifetime 1 --scope test --register-after-upload --protocol root --name 1gbtestfile.12 1gbtestfile.12 
 </ol>
