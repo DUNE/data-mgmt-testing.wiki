@@ -7,6 +7,7 @@ ls *.rpm; yum install epel-release-latest-7.noarch.rpm
 <li> you must be part of the "test" account
 <li> you must add a number of RPMS to the rucio client installation:
 <li> yum install xrootd-client fetch-crl gfal2-python3
+<li> yum install vo-client voms-clients-cpp
 <li> make a 1gbtestfile as follows:  dd if=/dev/zero of=1gbtestfile.myname  bs=1024 count=1000000
 <li> get a voms proxy as follows
 <li> voms-proxy-init -voms dune:/dune/Role=Analysis -noregen
