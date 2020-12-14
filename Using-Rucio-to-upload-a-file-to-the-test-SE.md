@@ -1,5 +1,9 @@
 To successfully use rucio to upload and download files:
 <ol>
+<li> have to enable "EPEL" repo on your VM: cd /tmp; 
+wget https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm ; 
+ls *.rpm; yum install epel-release-latest-7.noarch.rpm
+
 <li> you must be part of the "test" account
 <li> you must add a number of RPMS to the rucio client installation:
 <li> yum install xrootd-client fetch-crl gfal2-python3
