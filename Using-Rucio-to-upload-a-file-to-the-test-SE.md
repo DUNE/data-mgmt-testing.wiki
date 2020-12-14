@@ -2,5 +2,9 @@ To successfully use rucio to upload and download files:
 <ol>
 <li> you must be part of the "test" account
 <li> you must add a number of RPMS to the rucio client installation:
-<li> xrootd-clients, fetch-col
+<li> yum install xrootd-client fetch-crl gfal2-python3
+<li> make a 1gbtestfile as follows:  dd if=/dev/zero of=1gbtestfile.myname  bs=1024 count=1000000
+<li> get a voms proxy as follows
+<li> voms-proxy-init -voms dune:/dune/Role=Analysis
+<li> rucio -v -a test  upload  
 </ol>
