@@ -6,7 +6,7 @@ ls *.rpm; yum install epel-release-latest-7.noarch.rpm
 
 <li> you must be part of the "test" account
 <li> you must add a number of RPMS to the rucio client installation:
-<li> (root) yum install xrootd-client fetch-crl gfal2-python3
+<li> (root) yum install xrootd-client fetch-crl gfal2-python3 gfal2-plugin-http gfal2-plugin-xrootd gfal2-plugin-file gfal2-plugin-srm gfal2-plugin-gridftp
 <li> (user) In your rucio directory-- ln -s /usr/lib64/python3.6/site-packages/gfal2.so lib/python3.6/site-packages/gfal2.so (substitute python2.7 if you are using python2.7)
 <li> (root) yum install vo-client voms-clients-cpp
 <li> (user) make a 1gbtestfile as follows:  dd if=/dev/zero of=1gbtestfile.myname  bs=1024 count=1000000
