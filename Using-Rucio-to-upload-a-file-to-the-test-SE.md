@@ -14,3 +14,9 @@ ls *.rpm; yum install epel-release-latest-7.noarch.rpm
 <li> (user) voms-proxy-init -voms dune:/dune/Role=Analysis -noregen
 <li> (user) rucio -v -a test  upload --rse FNAL_DCACHE_TEST --lifetime 1 --scope test --register-after-upload --protocol root --name 1gbtestfile.myname 1gbtestfile.myname 
 </ol>
+
+Then to transfer a file (to Manchester for example)
+
+rucio -a test add-rule test:1gbtestfile.myname 1 MANCHESTER
+
+
