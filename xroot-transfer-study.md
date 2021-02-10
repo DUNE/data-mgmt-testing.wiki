@@ -16,6 +16,8 @@ For now I'm running a jupyter notebook full of very nasty code that.
 
 <pre> info[project_id][file_id][timestamp] </pre>
 
+that is written out as inputs_<input_file>.csv
+
 3) gathers all the info for a file_id and sorts by timestamp 
 
 4) tries to dig out a start and stop time and assemble a summary of the information for that file
@@ -24,4 +26,42 @@ For now I'm running a jupyter notebook full of very nasty code that.
 
   consumed and skipped mark the end of a successful or failed stream
 
-5) outputs it in CSV format. 
+5) outputs it as processed_<input_file>.csv  
+
+Things to look for in that file:
+
+file_id - unique ID for file, key for sort
+
+start_time
+
+end_time
+
+last_event
+
+project_name - name of the project, may give a hint of what it does
+node
+
+file_url - where the file was streamed from
+
+file_size - size in B
+
+user - whodonit.  
+
+last_file_state
+
+last_process_state
+
+ended
+
+livetime - time between transferred and consumed
+
+Success - did it actually succeeed
+
+username - duplicate
+
+project_id -  other key we select on
+
+file_count - not used
+
+rate - size/time/10^6, rate in MB
+
