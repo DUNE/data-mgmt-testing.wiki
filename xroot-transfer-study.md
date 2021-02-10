@@ -30,7 +30,7 @@ that is written out as inputs_<input_file>.csv
 
 Things to look for in that file:
 
-file_id - unique ID for file, key for sort
+<pre>file_id - unique ID for file, key for sort
 
 start_time
 
@@ -64,4 +64,4 @@ project_id -  other key we select on
 file_count - not used
 
 rate - size/time/10^6, rate in MB
-
+</pre>
