@@ -39,9 +39,10 @@ end_time
 last_event
 
 project_name - name of the project, may give a hint of what it does
-node
 
-file_url - where the file was streamed from
+node - place where CPU was.  Some are not very clear, will need to get location info
+
+file_url - where the file was streamed from + additional info. 
 
 file_size - size in B
 
