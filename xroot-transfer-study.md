@@ -12,6 +12,10 @@ But to get a lot of data you need to do some coding.
 
 There is now a python3 script [ByDay.py](https://github.com/DUNE/data-mgmt-testing/blob/main/XrootParser/ByDay.py) which drives a program called [Utils.py](https://github.com/DUNE/data-mgmt-testing/blob/main/XrootParser/Utils.py).
 
+You run it by editing ByDay to have the right date range and then
+
+ python3 ByDay.py
+
 * In Utils, it first finds a set of samweb projects that started over a date range.
 
 * It then pulls their sam_events logs from elastic search
