@@ -1,4 +1,4 @@
-[We can now mine xrootd transfers for specific sam data access projects.
+We can now mine xrootd transfers for specific sam data access projects.
 
 One finds the projects (a run over a lot of files with a particular application) at:
 
