@@ -24,7 +24,7 @@ You run it by editing ByDay to have the right date range and then
 
 * It then write out a json dump with the first and last operations performed on that file. 
 
-Utils.py requires the [sam-web-client][https://cdcvs.fnal.gov/redmine/projects/sam-web-client/wiki/Wiki] 
+Utils.py requires the [sam-web-client](https://cdcvs.fnal.gov/redmine/projects/sam-web-client/wiki/Wiki)
 
 you can get it out of ups/upd or via 
 
