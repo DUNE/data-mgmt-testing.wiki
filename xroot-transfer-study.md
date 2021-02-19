@@ -1,4 +1,4 @@
-We can now mine xrootd transfers for specific sam data access projects.
+[We can now mine xrootd transfers for specific sam data access projects.
 
 One finds the projects (a run over a lot of files with a particular application) at:
 
@@ -12,12 +12,43 @@ But to get a lot of data you need to do some coding.
 
 There is now a python3 script [ByDay.py](https://github.com/DUNE/data-mgmt-testing/blob/main/XrootParser/ByDay.py) which drives a program called [Utils.py](https://github.com/DUNE/data-mgmt-testing/blob/main/XrootParser/Utils.py).
 
-In Utils, it first finds a set of samweb projects that started over a date range.
+* In Utils, it first finds a set of samweb projects that started over a date range.
 
-It then pulls their sam_events logs from elastic search
+* It then pulls their sam_events logs from elastic search
 
-It then sorts them by project_id and file_id and timestamp to figure out the first and last operations on a file
+* It then sorts them by project_id and file_id and timestamp to figure out the first and last operations on a file
 
-It then write out a json dump with the first and last operations performed on that file. 
+* It then write out a json dump with the first and last operations performed on that file. 
 
-Utils.py requires the sam-web-client
+Utils.py requires the [sam-web-client][https://cdcvs.fnal.gov/redmine/projects/sam-web-client/wiki/Wiki] 
+
+you can get it out of ups/upd or via 
+
+ git clone http://cdcvs.fnal.gov/projects/sam-web-client
+
+<pre>
+export SAMWEB_DIR=$HOME/sam-web-client
+export PATH=$PATH:$SAMWEB_DIR/bin
+export SAMWEB_SRC=$SAMWEB_DIR/python
+export PYTHONPATH=$PYTHONPATH:$SAMWEB_DIR/python
+export EXPERIMENT=dune
+</pre>
+
+Outputs for each step look like:
+
+<pre>
+raw_2021-01-13_2021-01-14.json
+results_2021-01-13_2021-01-14.json
+summary_2021-01-13_2021-01-14.json
+</pre>
+
+EXPERTS ONLY
+
+Analyzing those data currently requires the Analyzer.py script which is a bit funky as I can't get it to work with python3 
+
+<pre>
+ups setup root v6_18_04d -f Linux64bit+3.10-2.17 -z /cvmfs/larsoft.opensciencegrid.org/products -q e19:prof
+</pre>
+
+py2 Analyzer.py should spit out nice histograms based on a large # of files. 
+
