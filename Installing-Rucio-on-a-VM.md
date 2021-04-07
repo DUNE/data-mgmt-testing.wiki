@@ -95,6 +95,7 @@ You then need to get access to the Fermilab Certificates  - install the certs on
 
 <pre>
 wget http://repo.opensciencegrid.org/osg/3.5/osg-3.5-el7-release-latest.rpm
+rpm -i osg-3.5-el7-release-latest.rpm 
 yum install osg-ca-certs
 </pre>
 
