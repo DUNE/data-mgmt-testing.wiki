@@ -43,6 +43,12 @@ summary_2021-01-13_2021-01-14.jsonl
 summary_2021-01-13_2021-01-14.json
 </pre>
 
+Heidi runs this in /dune/data/users/schellma/data-mgmt-testing/XrootParser
+which is accessible from dunegpvm01 by any dune user.
+
+We need to clone this setup in our own area.
+
+
 EXPERTS ONLY
 
 Analyzing those data currently requires the Analyzer.py script which depends on root and can be touchy.  I use a conda install of root to get it to work reliably but... 
